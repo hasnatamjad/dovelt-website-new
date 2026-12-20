@@ -21,7 +21,7 @@ const icons: LucideIcon[] = [Bot, Workflow, AppWindow, Layers, LayoutDashboard, 
 
 export function Services() {
   return (
-    <Section id="services" labelledBy="services-title" className="bg-secondary">
+    <Section id="services" labelledBy="services-title" className="bg-white">
       <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end lg:gap-20">
         <h2
           id="services-title"
