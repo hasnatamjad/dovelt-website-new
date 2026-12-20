@@ -65,7 +65,10 @@ function HomeV4() {
             <WorkflowShowcase />
           </main>
           <Footer />
-          <FloatingActions />
+          {/* Phones: no floating WhatsApp button or bottom "Book a free call" bar on this page. */}
+          <div className="hidden md:block">
+            <FloatingActions />
+          </div>
         </div>
       </PlaybackProvider>
     </MotionConfig>
