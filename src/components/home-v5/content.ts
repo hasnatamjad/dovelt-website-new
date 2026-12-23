@@ -183,25 +183,26 @@ export const process = {
 };
 
 export const about = {
-  heading: "Why businesses",
-  headingHighlight: "choose Dovelt",
-  intro: "We judge every build by the hours and costs it takes off your team.",
+  heading: "We measure success",
+  headingHighlight: "in time saved.",
+  intro: "In 2026, good ideas are everywhere. The businesses that win are the ones that ship them first.",
+  // TODO: confirm Dovelt can back the two numbers below before this page goes on the main domain.
   points: [
     {
-      title: "AI built into every system",
-      text: "Agents and automations take the repeat work off your team.",
+      title: "3 to 5x more done per person",
+      text: "AI workflows take the busywork off your team, so each person gets more done.",
     },
     {
-      title: "Senior engineers on every project",
-      text: "Senior engineers design and oversee every system.",
+      title: "First delivery within 72 hours",
+      text: "We start building in week one, with no long onboarding.",
     },
     {
-      title: "Works with the tools you use",
-      text: "We connect to your CRM, inbox, calendar and billing.",
+      title: "From idea to prototype in hours",
+      text: "See a working version of your idea before you commit to the full build.",
     },
     {
-      title: "One team before and after launch",
-      text: "The same team supports, fixes and improves it once it's live.",
+      title: "Engineers who know your industry",
+      text: "Senior engineers who understand your business from the first call.",
     },
   ],
   support: "After launch, we stay on for updates and fixes.",
