@@ -39,7 +39,7 @@ export function HeroImage() {
           <p className="text-sm font-semibold tracking-wide text-[#7DF3DF]">{heroImage.eyebrow}</p>
           <h2
             id="hero-alt-title"
-            className="mt-5 text-balance font-display text-[2.5rem] font-semibold leading-[1.08] tracking-[-0.03em] sm:text-6xl"
+            className="mt-5 text-pretty font-display text-[2.25rem] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-5xl lg:text-6xl"
           >
             {heroImage.titleStart}{" "}
             <span className="bg-gradient-to-r from-[#7DF3DF] via-[#2DD4BF] to-[#0E9F90] bg-clip-text text-transparent">

@@ -18,7 +18,7 @@ export function Faq() {
         <Reveal className="lg:sticky lg:top-32 lg:self-start">
           <h2
             id="faq-title"
-            className="font-display text-[2rem] font-semibold leading-[2.5rem] tracking-[-0.02em] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-md text-balance"
+            className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-md text-pretty"
           >
             {faq.heading}
           </h2>

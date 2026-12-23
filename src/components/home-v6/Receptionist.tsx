@@ -78,7 +78,7 @@ export function Receptionist() {
             <p className="type-caption text-primary-foreground/60">{receptionist.eyebrow}</p>
             <h2
               id="receptionist-title"
-              className="font-display text-[2rem] font-semibold leading-[2.5rem] tracking-[-0.02em] lg:text-[2.75rem] lg:leading-[3.25rem] mt-4 text-balance"
+              className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] mt-4 text-pretty"
             >
               {receptionist.heading}
             </h2>

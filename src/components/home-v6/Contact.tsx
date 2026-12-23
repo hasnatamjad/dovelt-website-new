@@ -129,7 +129,7 @@ export function Contact() {
       <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end lg:gap-20">
         <h2
           id="contact-title"
-          className="font-display text-[2rem] font-semibold leading-[2.5rem] tracking-[-0.02em] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-lg text-balance"
+          className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-lg text-pretty"
         >
           {contact.heading}
         </h2>

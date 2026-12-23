@@ -164,7 +164,7 @@ export function Hero() {
         <div>
           <h1
             id="hero-title"
-            className={`max-w-lg text-balance font-display text-[2.5rem] font-semibold leading-[1.08] tracking-[-0.03em] sm:text-[3.25rem] lg:text-[3.5rem] ${enter}`}
+            className={`max-w-xl text-pretty font-display text-[2.25rem] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[3rem] lg:text-[3.5rem] ${enter}`}
           >
             {hero.title}
           </h1>

@@ -25,7 +25,7 @@ export function CaseCard({ study }: { study: (typeof caseStudies)[number] }) {
         />
       </div>
       <div className="flex flex-col justify-center bg-primary p-8 text-primary-foreground lg:p-14">
-        <h3 className="font-display text-[1.75rem] font-semibold leading-9 tracking-tight lg:text-4xl lg:leading-[2.75rem]">
+        <h3 className="font-display text-[1.5rem] font-semibold leading-8 tracking-tight lg:text-4xl lg:leading-[2.75rem]">
           {study.title}
         </h3>
         <p className="type-caption mt-2 text-primary-foreground/70">{study.tools}</p>

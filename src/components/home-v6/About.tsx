@@ -12,10 +12,10 @@ const icons: LucideIcon[] = [Users, Handshake, Presentation, Globe];
 export function About() {
   return (
     <Section id="about" labelledBy="about-title" className="bg-secondary">
-      <Reveal className="mx-auto max-w-3xl text-center">
+      <Reveal className="max-w-3xl">
         <h2
           id="about-title"
-          className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] lg:text-5xl lg:leading-[3.5rem] text-balance"
+          className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] text-pretty"
         >
           {about.heading}
           <br />
@@ -23,7 +23,7 @@ export function About() {
             {about.headingHighlight}
           </span>
         </h2>
-        <p className="type-lead mx-auto mt-6 max-w-2xl text-muted-foreground">{about.intro}</p>
+        <p className="type-lead mt-6 max-w-2xl text-muted-foreground">{about.intro}</p>
       </Reveal>
 
       <ul className="mx-auto mt-14 grid max-w-5xl gap-10 sm:grid-cols-2 sm:gap-x-12 lg:mt-20 lg:gap-y-14">

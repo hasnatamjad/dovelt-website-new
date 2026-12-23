@@ -22,7 +22,7 @@ export function Services() {
       <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end lg:gap-20">
         <h2
           id="services-title"
-          className="font-display text-[2rem] font-semibold leading-[2.5rem] tracking-[-0.02em] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-xl text-balance"
+          className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-xl text-pretty"
         >
           {servicesIntro.heading}
         </h2>
@@ -46,17 +46,17 @@ export function Services() {
                   aria-expanded={isOpen}
                   aria-controls={panelId}
                   onClick={() => setOpen(isOpen ? null : service.id)}
-                  className="group flex w-full items-center gap-5 py-7 text-left focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 lg:gap-10 lg:py-9"
+                  className="group flex w-full items-center gap-4 py-6 text-left sm:gap-5 sm:py-7 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 lg:gap-10 lg:py-9"
                 >
                   <span
                     className={cn(
-                      "w-8 shrink-0 font-display text-sm font-semibold tabular-nums transition-colors lg:w-12 lg:text-base",
+                      "w-7 shrink-0 font-display text-sm font-semibold tabular-nums transition-colors sm:w-8 lg:w-12 lg:text-base",
                       isOpen ? "text-[#0E9F90]" : "text-muted-foreground",
                     )}
                   >
                     {number}
                   </span>
-                  <span className="flex-1 text-balance font-display text-[1.375rem] font-semibold leading-7 tracking-tight lg:text-[2rem] lg:leading-10">
+                  <span className="flex-1 text-pretty font-display text-[1.125rem] font-semibold leading-6 tracking-tight sm:text-[1.375rem] sm:leading-7 lg:text-[2rem] lg:leading-10">
                     {service.headline}
                   </span>
                   {/* Small plus that turns into a minus: the upright bar folds away when open. */}

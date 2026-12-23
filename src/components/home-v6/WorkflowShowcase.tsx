@@ -91,7 +91,7 @@ export function WorkflowShowcase() {
       <Reveal className="max-w-2xl">
         <h2
           id="workflow-title"
-          className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] text-balance lg:text-5xl lg:leading-[3.25rem]"
+          className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] text-pretty"
         >
           {copy.heading}
         </h2>

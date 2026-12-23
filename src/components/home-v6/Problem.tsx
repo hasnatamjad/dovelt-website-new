@@ -23,7 +23,7 @@ export function Problem() {
       <Reveal className="max-w-3xl">
         <h2
           id="problem-title"
-          className="font-display text-[2rem] font-semibold leading-[2.5rem] tracking-[-0.02em] lg:text-[2.75rem] lg:leading-[3.25rem] text-balance"
+          className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] text-pretty"
         >
           {problem.heading}
         </h2>
