@@ -26,6 +26,7 @@ import { cn } from "@/lib/utils";
 
 import { contactSchema, type ContactField } from "./contactSchema";
 import { contact, contactNeeds, EMAIL, linkTarget, whatsappHref } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 const steps = contact.steps;
 const LAST = steps.length - 1;
@@ -131,7 +132,7 @@ export function Contact() {
           id="contact-title"
           className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] lg:text-5xl lg:leading-[3.25rem] max-w-lg text-balance"
         >
-          {contact.heading}
+          {gradientText(contact.heading)}
         </h2>
         <div>
           <p className="type-lead max-w-md">{contact.text}</p>

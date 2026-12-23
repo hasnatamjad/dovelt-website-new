@@ -17,6 +17,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 import { receptionist } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 const icons: DoveltIcon[] = [CallIn, AgentAnswers, Qualifies, Books, CrmUpdated, FollowUp];
 const LAST = receptionist.flow.length - 1;
@@ -82,7 +83,7 @@ export function Receptionist() {
               id="receptionist-title"
               className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] lg:text-5xl lg:leading-[3.25rem] mt-4 text-balance"
             >
-              {receptionist.heading}
+              {gradientText(receptionist.heading, "dark")}
             </h2>
             <p className="type-lead mt-5 text-primary-foreground/80">{receptionist.text}</p>
           </Reveal>

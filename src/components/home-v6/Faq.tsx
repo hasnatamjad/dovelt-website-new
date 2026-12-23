@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/accordion";
 
 import { faq, faqs } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 /** One column of questions beside a sticky heading, so the next step stays on screen. */
 export function Faq() {
@@ -20,7 +21,7 @@ export function Faq() {
             id="faq-title"
             className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-md text-pretty"
           >
-            {faq.heading}
+            {gradientText(faq.heading)}
           </h2>
           <div className="mt-10 max-w-sm rounded-3xl border bg-card p-6 lg:p-8">
             <h3 className="type-h3">{faq.sidebarTitle}</h3>

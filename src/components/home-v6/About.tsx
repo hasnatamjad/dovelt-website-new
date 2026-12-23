@@ -4,6 +4,7 @@ import { Section } from "./Section";
 import { Reveal } from "@/components/motion/Reveal";
 
 import { about } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 // One icon per point, in the same order: output, fast start, prototypes, industry know-how.
 const icons: DoveltIcon[] = [TeamOutput, FastStart, Prototype, Industry];
@@ -17,11 +18,7 @@ export function About() {
           id="about-title"
           className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] text-pretty"
         >
-          {about.heading}
-          <br />
-          <span className="bg-gradient-to-r from-[#2DD4BF] to-[#0E9F90] bg-clip-text text-transparent">
-            {about.headingHighlight}
-          </span>
+          {gradientText(about.heading)}
         </h2>
         <p className="type-lead mt-6 max-w-2xl text-muted-foreground">{about.intro}</p>
       </Reveal>

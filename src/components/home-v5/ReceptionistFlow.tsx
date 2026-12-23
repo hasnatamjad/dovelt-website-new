@@ -20,6 +20,7 @@ import {
   type WorkflowIcon,
   type WorkflowNode,
 } from "./WorkflowCanvas";
+import { gradientText } from "@/components/GradientText";
 
 /*
  * The call comes in on the left and steps up to a record lookup before it reaches the agent.
@@ -136,7 +137,7 @@ export function ReceptionistFlow() {
           id="receptionist-flow-title"
           className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] text-balance lg:text-5xl lg:leading-[3.25rem]"
         >
-          {copy.heading}
+          {gradientText(copy.heading)}
         </h2>
         <p className="mt-5 text-[17px] leading-7">{copy.text}</p>
       </Reveal>

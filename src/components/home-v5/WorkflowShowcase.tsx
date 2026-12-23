@@ -19,6 +19,7 @@ import {
   type WorkflowIcon,
   type WorkflowNode,
 } from "./WorkflowCanvas";
+import { gradientText } from "@/components/GradientText";
 
 // Which step each part lights up on. The last step is the finished state it rests on.
 const STEP = { trigger: 0, lookup: 1, agent: 2, tools: 3, parse: 4, notify: 5, end: 6 } as const;
@@ -93,7 +94,7 @@ export function WorkflowShowcase() {
           id="workflow-title"
           className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] text-balance lg:text-5xl lg:leading-[3.25rem]"
         >
-          {copy.heading}
+          {gradientText(copy.heading)}
         </h2>
         <p className="mt-5 text-[17px] leading-7">{copy.text}</p>
       </Reveal>

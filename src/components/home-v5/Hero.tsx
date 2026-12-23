@@ -4,6 +4,7 @@ import { placeholders } from "@/assets/placeholders";
 import { cn } from "@/lib/utils";
 
 import { demo, hero } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 // CSS entrance so the first screen appears without waiting for scripts.
 const enter =
@@ -162,7 +163,7 @@ export function Hero() {
             id="hero-title"
             className={`max-w-lg text-balance font-display text-[2.25rem] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-5xl lg:text-5xl ${enter}`}
           >
-            {hero.title}
+            {gradientText(hero.title)}
           </h1>
           <p className={`type-lead mt-5 max-w-md motion-safe:delay-150 ${enter}`}>{hero.subhead}</p>
 

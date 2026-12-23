@@ -41,7 +41,7 @@ export const navLinks = [
 ] as const;
 
 export const hero = {
-  title: "AI agents, automation and software that cut your costs.",
+  title: "*AI agents*, automation and software that cut your costs.",
   subhead: "We build AI systems, custom software and websites that take repeat work off your team.",
   reassurance: "Free call. 5+ years and 60+ GoHighLevel projects delivered.",
 };
@@ -58,7 +58,7 @@ export const heroImage = {
 } as const;
 
 export const problem = {
-  heading: "Where your business loses time and money.",
+  heading: "Where your business loses *time and money*.",
   intro: "It never shows on an invoice. It shows in lost hours, missed calls and customers who went elsewhere.",
   // One per column; leads and texts are kept to similar lengths so the columns line up.
   points: [
@@ -81,7 +81,7 @@ export const problem = {
 };
 
 export const servicesIntro = {
-  heading: "Our services",
+  heading: "*Services* we offer",
   intro: "Most clients start with an AI agent or an automation, then add more.",
   more: "Learn more",
 };
@@ -134,7 +134,7 @@ export const services = [
 
 export const receptionist = {
   eyebrow: "AI receptionist",
-  heading: "Never miss a call again.",
+  heading: "Never miss a *call* again.",
   text: "Your AI receptionist answers in seconds, books the appointment and sends the follow-up, day or night.",
   // Six steps, one per icon in Receptionist.tsx.
   flow: [
@@ -151,7 +151,7 @@ export const receptionist = {
 } as const;
 
 export const work = {
-  heading: "Our recent projects",
+  heading: "Our recent *projects*",
   intro: "Stores, ordering systems and business software we've built for clients.",
   labels: { problem: "The problem", built: "What we built", result: "The result" },
   viewCase: "Ask about a project like this",
@@ -159,7 +159,7 @@ export const work = {
 };
 
 export const process = {
-  heading: "How we work",
+  heading: "How we *work*",
   steps: [
     {
       title: "Discover",
@@ -183,8 +183,7 @@ export const process = {
 };
 
 export const about = {
-  heading: "We measure success",
-  headingHighlight: "in time saved.",
+  heading: "We measure success\nin *time saved*.",
   intro: "In 2026, good ideas are everywhere. The businesses that win are the ones that ship them first.",
   // TODO: confirm Dovelt can back the two numbers below before this page goes on the main domain.
   points: [
@@ -232,7 +231,7 @@ export const numbers: { value: number | null; display: string; label: string; co
   ];
 
 export const faq = {
-  heading: "Common questions",
+  heading: "Common *questions*",
   sidebarTitle: "Still unsure?",
   sidebarText: "Tell us what you need and we'll tell you if we can help.",
 };
@@ -281,7 +280,7 @@ export const faqs = [
 ];
 
 export const contact = {
-  heading: "Tell us what you need.",
+  heading: "Tell us what you *need*.",
   text: "Answer a few quick questions and we'll get back to you.",
   submit: "Send my message",
   success: "Thanks, we have your message. We will be in touch soon.",
@@ -469,7 +468,7 @@ export const demo = {
 
 /** The animated workflow canvas. The labels are sample steps, not a real client's setup. */
 export const workflowShowcase = {
-  heading: "How an automated workflow handles an enquiry.",
+  heading: "How an automated *workflow* handles an enquiry.",
   text: "A new enquiry comes in, an AI agent checks it, and your team gets one clear email.",
   alt: "An animated workflow: a website enquiry is checked against the CRM, qualified by an AI agent that uses five tools, sorted, and sent to the team by email",
   trigger: { label: "New enquiry", note: "Website form" },
@@ -482,7 +481,7 @@ export const workflowShowcase = {
 
 /** The animated receptionist canvas. The labels are sample steps, not a real client's setup. */
 export const receptionistFlow = {
-  heading: "How the AI receptionist books a call.",
+  heading: "How the *AI receptionist* books a call.",
   text: "It answers, checks your calendar, books the meeting and sends the confirmation.",
   alt: "An animated workflow: an incoming call triggers a customer record lookup, then a voice agent that uses a voice, an AI model and your services and prices. The call is routed two ways: a calendar check and video meeting for a booking, and a CRM update for every call. Both end in a WhatsApp confirmation",
   trigger: { label: "Incoming call", note: "Customer rings" },

@@ -5,6 +5,7 @@ import { Section } from "@/components/home/Section";
 import { Reveal } from "@/components/motion/Reveal";
 
 import { problem } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 // One picture per point, in the same order: manual data entry, missed meetings and calls, scattered tools.
 const pictures = [
@@ -24,7 +25,7 @@ export function Problem() {
           id="problem-title"
           className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] lg:text-5xl lg:leading-[3.25rem] text-balance"
         >
-          {problem.heading}
+          {gradientText(problem.heading)}
         </h2>
         <p className="type-lead mt-5">{problem.intro}</p>
       </Reveal>

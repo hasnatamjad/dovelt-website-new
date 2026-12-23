@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 
 import { services, servicesIntro } from "./content";
 import { serviceWidgets } from "./ServiceWidgets";
+import { gradientText } from "@/components/GradientText";
 
 /**
  * The six services as a numbered accordion. All closed to start; one open at a time.
@@ -24,7 +25,7 @@ export function Services() {
           id="services-title"
           className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] lg:text-5xl lg:leading-[3.25rem] max-w-xl text-balance"
         >
-          {servicesIntro.heading}
+          {gradientText(servicesIntro.heading)}
         </h2>
         <p className="type-lead max-w-xl">{servicesIntro.intro}</p>
       </Reveal>

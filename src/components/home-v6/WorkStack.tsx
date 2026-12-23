@@ -8,6 +8,7 @@ import { caseStudies } from "@/data/caseStudies-v5";
 
 import { CaseCard } from "./CaseCard";
 import { links, work } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 const TOP = 112; // where the first card rests, below the header
 const PEEK = 18; // how much of each earlier card stays visible above the next
@@ -101,7 +102,7 @@ export function WorkStack() {
           id="work-title"
           className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-2xl text-pretty"
         >
-          {work.heading}
+          {gradientText(work.heading)}
         </h2>
         <p className="type-lead mt-5 max-w-xl">{work.intro}</p>
       </Reveal>

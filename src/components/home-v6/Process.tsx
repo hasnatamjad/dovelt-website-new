@@ -8,6 +8,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { cn } from "@/lib/utils";
 
 import { bookHref, process } from "./content";
+import { gradientText } from "@/components/GradientText";
 
 const icons: DoveltIcon[] = [Discover, Design, Build, Launch];
 const STEPS = process.steps.length;
@@ -37,7 +38,7 @@ export function Process() {
           id="process-title"
           className="font-display text-[1.75rem] font-semibold leading-[2.125rem] tracking-[-0.02em] sm:text-[2.25rem] sm:leading-[2.75rem] lg:text-[2.75rem] lg:leading-[3.25rem] max-w-xl text-pretty"
         >
-          {process.heading}
+          {gradientText(process.heading)}
         </h2>
       </Reveal>
 
