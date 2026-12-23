@@ -105,7 +105,7 @@ export const services = [
   {
     id: "websites",
     name: "Websites",
-    headline: "Website design and development",
+    headline: "Website development",
     text: "Shopify, WordPress, GoHighLevel and custom React sites, built to turn visitors into leads.",
     examples: ["Shopify", "WordPress", "GoHighLevel", "Custom React"],
   },
@@ -119,7 +119,7 @@ export const services = [
   {
     id: "custom-software",
     name: "Custom software",
-    headline: "Custom software and internal tools",
+    headline: "Custom softwares",
     text: "CRMs, ordering systems and admin panels built around how your business runs.",
     examples: ["Internal tools", "CRMs", "Ordering systems"],
   },
