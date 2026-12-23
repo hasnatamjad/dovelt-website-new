@@ -83,6 +83,7 @@ export const problem = {
 export const servicesIntro = {
   heading: "Our services",
   intro: "Most clients start with an AI agent or an automation, then add more.",
+  more: "Learn more",
 };
 
 /** In the order they matter to the business. Each one has a demo visual in ServiceWidgets.tsx, in this order. */
@@ -92,7 +93,6 @@ export const services = [
     name: "AI agents",
     headline: "AI voice and chat agents",
     text: "AI receptionists, voice agents and chatbots that answer calls and messages, day or night.",
-    cta: "Ask about AI agents",
     examples: ["Voice agents", "Chat agents", "AI receptionists", "RAG chatbots"],
   },
   {
@@ -100,7 +100,6 @@ export const services = [
     name: "AI workflows and automation",
     headline: "AI workflow automation",
     text: "n8n and custom workflows that connect your CRM, inbox and calendar, so data moves on its own.",
-    cta: "Ask about automation",
     examples: ["n8n workflows", "Custom pipelines", "Integrations"],
   },
   {
@@ -108,7 +107,6 @@ export const services = [
     name: "Websites",
     headline: "Website design and development",
     text: "Shopify, WordPress, GoHighLevel and custom React sites, built to turn visitors into leads.",
-    cta: "Ask about a website",
     examples: ["Shopify", "WordPress", "GoHighLevel", "Custom React"],
   },
   {
@@ -116,7 +114,6 @@ export const services = [
     name: "SaaS apps",
     headline: "SaaS product development",
     text: "Full SaaS products with accounts, billing and dashboards, from plan to launch.",
-    cta: "Ask about a SaaS build",
     examples: ["Accounts and roles", "Billing", "Dashboards"],
   },
   {
@@ -124,7 +121,6 @@ export const services = [
     name: "Custom software",
     headline: "Custom software and internal tools",
     text: "CRMs, ordering systems and admin panels built around how your business runs.",
-    cta: "Ask about custom software",
     examples: ["Internal tools", "CRMs", "Ordering systems"],
   },
   {
@@ -132,7 +128,6 @@ export const services = [
     name: "Mobile apps",
     headline: "Mobile app development",
     text: "iOS and Android apps for booking, ordering and field teams.",
-    cta: "Ask about a mobile app",
     examples: ["iOS and Android", "Field team apps", "Booking apps"],
   },
 ] as const;
