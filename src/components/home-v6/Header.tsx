@@ -17,11 +17,8 @@ export function Header() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4">
       <div
         className={cn(
-          "liquid-glass mx-auto transition-[border-radius,background-color] duration-300 motion-reduce:transition-none",
-          "md:max-w-[44rem] lg:max-w-[52rem]",
-          // Liquid glass at all times. A full pill while closed; the open phone menu gets a
-          // softer corner and a whiter pane so the links stay easy to read.
-          open ? "rounded-[1.75rem] bg-white/85" : "rounded-full",
+          // The bar stays the same liquid-glass pill at all times; the phone menu opens as its own panel below.
+          "liquid-glass mx-auto rounded-full md:max-w-[44rem] lg:max-w-[52rem]",
         )}
       >
         <div className="flex h-14 items-center justify-between gap-6 pl-6 pr-2 md:px-7">
@@ -58,32 +55,33 @@ export function Header() {
             </button>
           </div>
         </div>
-
-        <AnimatePresence>
-          {open && (
-            <motion.nav
-              id="mobile-nav"
-              aria-label="Mobile"
-              className="flex flex-col gap-1 border-t border-white/60 px-6 pb-6 pt-4 md:hidden"
-              initial={{ opacity: 0, y: -8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.2 }}
-            >
-              {navLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="type-body py-2.5 font-medium text-foreground"
-                  onClick={() => setOpen(false)}
-                >
-                  {link.label}
-                </a>
-              ))}
-            </motion.nav>
-          )}
-        </AnimatePresence>
       </div>
+
+      {/* Phone menu: a separate glass panel under the bar, unrolled from the top like a curtain. */}
+      <AnimatePresence>
+        {open && (
+          <motion.nav
+            id="mobile-nav"
+            aria-label="Mobile"
+            className="liquid-glass mx-auto mt-2 flex flex-col rounded-3xl bg-white/80 px-6 py-3 md:hidden"
+            initial={{ clipPath: "inset(0 0 100% 0 round 1.5rem)", opacity: 0, y: -6 }}
+            animate={{ clipPath: "inset(0 0 0% 0 round 1.5rem)", opacity: 1, y: 0 }}
+            exit={{ clipPath: "inset(0 0 100% 0 round 1.5rem)", opacity: 0, y: -6 }}
+            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="type-body border-b border-foreground/10 py-3 font-medium text-foreground last:border-b-0"
+                onClick={() => setOpen(false)}
+              >
+                {link.label}
+              </a>
+            ))}
+          </motion.nav>
+        )}
+      </AnimatePresence>
     </header>
   );
 }
