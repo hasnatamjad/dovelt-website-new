@@ -1,0 +1,76 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { MotionConfig } from "framer-motion";
+
+import { IconGradientDefs } from "@/components/home-v2/GradientIcon";
+import { PlaybackProvider } from "@/components/home-v2/playback";
+import { FloatingActions } from "@/components/home/FloatingActions";
+import { About } from "@/components/home-v5/About";
+import { Contact } from "@/components/home-v5/Contact";
+import { Faq } from "@/components/home-v5/Faq";
+import { Footer } from "@/components/home-v5/Footer";
+import { Header } from "@/components/home-v5/Header";
+import { Hero } from "@/components/home-v5/Hero";
+import { Problem } from "@/components/home-v5/Problem";
+import { Process } from "@/components/home-v5/Process";
+import { Receptionist } from "@/components/home-v5/Receptionist";
+import { ReceptionistFlow } from "@/components/home-v5/ReceptionistFlow";
+import { Services } from "@/components/home-v5/Services";
+import { Tools } from "@/components/home-v5/Tools";
+import { WorkflowShowcase } from "@/components/home-v5/WorkflowShowcase";
+import { WorkStack } from "@/components/home-v5/WorkStack";
+import { SmoothScroll } from "@/components/motion/SmoothScroll";
+
+const TITLE = "Dovelt | AI Agents, Automation and Custom Software";
+const DESCRIPTION =
+  "Dovelt builds AI agents, workflow automation, SaaS products, custom software, mobile apps and websites that cut your costs and save your time.";
+
+// Home v5: home-v4's layout with the copy rewritten so every heading says plainly what it is.
+// Kept out of search results while the owner compares versions. To make it the homepage,
+// move this component into src/routes/index.tsx.
+export const Route = createFileRoute("/home-v5")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { name: "robots", content: "noindex" },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: HomeV5,
+});
+
+function HomeV5() {
+  return (
+    <MotionConfig reducedMotion="user">
+      <SmoothScroll />
+      <PlaybackProvider>
+        <IconGradientDefs />
+        <div id="top" className="overflow-x-clip">
+          <Header />
+          <main>
+            <Hero />
+            <Tools />
+            <Problem />
+            <Services />
+            <Receptionist />
+            <ReceptionistFlow />
+            <WorkStack />
+            <Process />
+            <About />
+            <Faq />
+            <Contact />
+            <WorkflowShowcase />
+          </main>
+          <Footer />
+          {/* Phones: no floating WhatsApp button or bottom "Book a free call" bar on this page. */}
+          <div className="hidden md:block">
+            <FloatingActions />
+          </div>
+        </div>
+      </PlaybackProvider>
+    </MotionConfig>
+  );
+}
