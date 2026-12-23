@@ -372,11 +372,11 @@
   border-color: transparent;
   background-image: linear-gradient(
     180deg,
-    rgb(255 255 255 / 0.16) 0%,
-    rgb(255 255 255 / 0.04) 100%
+    rgb(255 255 255 / 0.3) 0%,
+    rgb(255 255 255 / 0.12) 100%
   );
-  -webkit-backdrop-filter: blur(8px) saturate(300%) brightness(1.22) contrast(1.1);
-  backdrop-filter: blur(8px) saturate(300%) brightness(1.22) contrast(1.1);
+  -webkit-backdrop-filter: blur(12px) saturate(260%) brightness(1.2) contrast(1.08);
+  backdrop-filter: blur(12px) saturate(260%) brightness(1.2) contrast(1.08);
   /* Keeps the menu text readable on whatever the clear pane shows. */
   text-shadow: 0 0 10px rgb(255 255 255 / 0.85), 0 0 2px rgb(255 255 255 / 0.9);
   box-shadow:
