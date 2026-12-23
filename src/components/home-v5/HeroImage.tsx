@@ -15,19 +15,23 @@ export function HeroImage() {
       aria-labelledby="hero-alt-title"
       className="relative isolate overflow-hidden bg-[#07131A] text-white"
     >
-      <img
-        src={placeholders.techBackground}
-        alt=""
-        width={2400}
-        height={1350}
-        loading="lazy"
-        decoding="async"
-        className="absolute inset-0 -z-20 size-full object-cover object-[70%_center]"
-      />
-      {/* Overlay: dark on the text side, lighter where the network shows through. */}
+      {/* Phones get a portrait image (network at the top, grid at the bottom); larger screens the wide one. */}
+      <picture>
+        <source media="(max-width: 1023px)" srcSet={placeholders.techBackgroundMobile} />
+        <img
+          src={placeholders.techBackground}
+          alt=""
+          width={2400}
+          height={1350}
+          loading="lazy"
+          decoding="async"
+          className="absolute inset-0 -z-20 size-full object-cover object-top lg:object-[70%_center]"
+        />
+      </picture>
+      {/* Overlay: on phones a light top-to-bottom wash, on desktop dark on the text side. */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-[#07131A] via-[#07131A]/85 to-[#07131A]/30 max-lg:bg-[#07131A]/75"
+        className="absolute inset-0 -z-10 bg-gradient-to-b from-[#07131A]/20 via-[#07131A]/55 to-[#07131A]/35 lg:bg-gradient-to-r lg:from-[#07131A] lg:via-[#07131A]/85 lg:to-[#07131A]/30"
       />
 
       <div className="mx-auto flex min-h-[640px] w-full max-w-[1340px] items-center px-6 py-24 lg:min-h-[720px] lg:py-32">
