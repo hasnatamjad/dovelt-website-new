@@ -49,7 +49,7 @@ export function Problem() {
                 <div className="mt-8 flex items-start gap-3">
                   <GradientIcon icon={icons[i] ?? Repeat2} className="mt-0.5 size-6 shrink-0" />
                   <div>
-                    <h3 className="font-display text-lg font-semibold tracking-tight xl:text-2xl">
+                    <h3 className="font-display text-xl font-semibold tracking-tight lg:text-2xl">
                       {point.lead}
                     </h3>
                     <p className="mt-2 text-base leading-6">{point.text}</p>
