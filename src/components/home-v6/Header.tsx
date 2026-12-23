@@ -34,12 +34,12 @@ export function Header() {
         className={cn(
           "mx-auto rounded-2xl border transition-[max-width,box-shadow,background-color,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none",
           compact ? "md:max-w-[34rem] lg:max-w-[40rem]" : "md:max-w-[46rem] lg:max-w-[58rem]",
-          // At the top: no border, no shadow, no background. Scrolled: liquid glass. Menu open: solid.
+          // At the top: no border, soft shadow on a light frosted bar. Scrolled: liquid glass. Menu open: solid.
           open
             ? "border-white bg-white shadow-soft"
             : scrolled
               ? "liquid-glass"
-              : "border-transparent bg-transparent shadow-none",
+              : "border-transparent bg-white/70 shadow-soft backdrop-blur-md",
         )}
       >
         <div className="flex h-16 items-center justify-between gap-6 pl-5 pr-3 md:pl-6">
