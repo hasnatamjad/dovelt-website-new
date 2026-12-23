@@ -62,12 +62,12 @@ export function Services() {
                   {/* Small plus that turns into a minus: the upright bar folds away when open. */}
                   <span
                     aria-hidden="true"
-                    className="relative flex size-7 shrink-0 items-center justify-center rounded-full bg-brand-gradient text-foreground transition-transform duration-300 group-hover:scale-110"
+                    className="relative flex size-[1.375rem] shrink-0 items-center justify-center rounded-full bg-brand-gradient text-foreground transition-transform duration-300 group-hover:scale-110 lg:size-7"
                   >
-                    <span className="absolute h-[1.5px] w-2.5 rounded-full bg-current" />
+                    <span className="absolute h-[1.5px] w-2 rounded-full bg-current lg:w-2.5" />
                     <span
                       className={cn(
-                        "absolute h-2.5 w-[1.5px] rounded-full bg-current transition-transform duration-300",
+                        "absolute h-2 w-[1.5px] rounded-full bg-current transition-transform duration-300 lg:h-2.5",
                         isOpen ? "scale-y-0" : "scale-y-100",
                       )}
                     />
