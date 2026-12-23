@@ -1,7 +1,6 @@
-import { KeyRound, Layers, Target, Zap, type LucideIcon } from "lucide-react";
+import { Bot, LifeBuoy, PlugZap, UserCheck, type LucideIcon } from "lucide-react";
 
 import { placeholders } from "@/assets/placeholders";
-import { GradientIcon } from "@/components/home-v2/GradientIcon";
 import { BookCallButton } from "@/components/home/Cta";
 import { Section } from "@/components/home/Section";
 import { CountUp } from "@/components/motion/CountUp";
@@ -10,7 +9,8 @@ import { cn } from "@/lib/utils";
 
 import { about, numbers } from "./content";
 
-const icons: LucideIcon[] = [Target, Layers, Zap, KeyRound];
+// One icon per point, in the same order: AI, senior engineers, integrations, support.
+const icons: LucideIcon[] = [Bot, UserCheck, PlugZap, LifeBuoy];
 
 export function About() {
   return (
@@ -21,7 +21,10 @@ export function About() {
             id="about-title"
             className="font-display text-[2.125rem] font-semibold leading-10 tracking-[-0.025em] lg:text-5xl lg:leading-[3.25rem] max-w-md text-balance"
           >
-            {about.heading}
+            {about.heading}{" "}
+            <span className="bg-gradient-to-r from-[#2DD4BF] to-[#0E9F90] bg-clip-text text-transparent">
+              {about.headingHighlight}
+            </span>
           </h2>
           <p className="mt-6 max-w-xl text-[17px] leading-7">{about.intro}</p>
           {/* TODO: replace with a real photo of the team or office */}
@@ -40,16 +43,26 @@ export function About() {
           <BookCallButton className="mt-9" />
         </Reveal>
 
-        <ul className="border-t">
+        {/* Each point: a teal icon tile, then a short title and one line. */}
+        <ul className="grid content-start gap-10 lg:gap-14">
           {about.points.map((point, i) => {
-            const icon = icons[i];
+            const Icon = icons[i];
             return (
-              <li key={point.title} className="border-b py-8 lg:py-10">
-                <Reveal className="flex items-start gap-5">
-                  {icon && <GradientIcon icon={icon} className="mt-0.5 size-8" />}
-                  <div>
-                    <h3 className="type-h3">{point.title}</h3>
-                    <p className="type-body mt-3 max-w-xl">{point.text}</p>
+              <li key={point.title}>
+                <Reveal className="flex items-start gap-5 lg:gap-7">
+                  {Icon && (
+                    <span
+                      aria-hidden="true"
+                      className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-brand-gradient text-foreground lg:size-16"
+                    >
+                      <Icon className="size-6 lg:size-7" strokeWidth={1.75} />
+                    </span>
+                  )}
+                  <div className="pt-1">
+                    <h3 className="font-display text-xl font-semibold tracking-tight lg:text-2xl">
+                      {point.title}
+                    </h3>
+                    <p className="type-body mt-2 max-w-xl text-muted-foreground">{point.text}</p>
                   </div>
                 </Reveal>
               </li>

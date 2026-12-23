@@ -183,24 +183,25 @@ export const process = {
 };
 
 export const about = {
-  heading: "Why Dovelt",
-  intro: "A software studio working with businesses in the US, Canada and Europe.",
+  heading: "Why businesses",
+  headingHighlight: "choose Dovelt",
+  intro: "We judge every build by the hours and costs it takes off your team.",
   points: [
     {
-      title: "Engineer-led.",
+      title: "AI built into every system",
+      text: "Agents and automations take the repeat work off your team.",
+    },
+    {
+      title: "Senior engineers on every project",
       text: "Senior engineers design and oversee every system.",
     },
     {
-      title: "Everything connected.",
-      text: "Your agents, software and website share the same data.",
+      title: "Works with the tools you use",
+      text: "We connect to your CRM, inbox, calendar and billing.",
     },
     {
-      title: "Fast delivery.",
-      text: "A clear scope and regular updates keep the build moving.",
-    },
-    {
-      title: "One accountable team.",
-      text: "The same team owns the result before and after launch.",
+      title: "One team before and after launch",
+      text: "The same team supports, fixes and improves it once it's live.",
     },
   ],
   support: "After launch, we stay on for updates and fixes.",
