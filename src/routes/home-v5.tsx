@@ -10,6 +10,7 @@ import { Faq } from "@/components/home-v5/Faq";
 import { Footer } from "@/components/home-v5/Footer";
 import { Header } from "@/components/home-v5/Header";
 import { Hero } from "@/components/home-v5/Hero";
+import { HeroImage } from "@/components/home-v5/HeroImage";
 import { Problem } from "@/components/home-v5/Problem";
 import { Process } from "@/components/home-v5/Process";
 import { Receptionist } from "@/components/home-v5/Receptionist";
@@ -52,6 +53,8 @@ function HomeV5() {
           <Header />
           <main>
             <Hero />
+            {/* Second hero to compare against the first. Keep one. */}
+            <HeroImage />
             <Tools />
             <Problem />
             <Services />

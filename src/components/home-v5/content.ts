@@ -41,37 +41,45 @@ export const navLinks = [
 ] as const;
 
 export const hero = {
-  title: "AI systems that cut your costs and save your time.",
-  subhead:
-    "We build AI agents, workflow automation, custom software and websites that take repeat work off your team.",
-  reassurance: "Free call to scope your project. 5+ years and 60+ GoHighLevel projects delivered.",
+  title: "AI agents, automation and software that cut your costs.",
+  subhead: "We build AI systems, custom software and websites that take repeat work off your team.",
+  reassurance: "Free call. 5+ years and 60+ GoHighLevel projects delivered.",
 };
 
+/** The second hero, with the tech background and no mockups. */
+export const heroImage = {
+  eyebrow: "AI agents, automation, software and websites",
+  titleStart: "Let AI handle the repeat work",
+  titleHighlight: "in your business.",
+  subhead:
+    "AI agents that answer calls, workflows that run on their own, and software built around how you work.",
+  reassurance: "Free call. 5+ years and 60+ GoHighLevel projects delivered.",
+  services: ["AI agents", "Automation", "SaaS apps", "Custom software", "Mobile apps", "Websites"],
+} as const;
+
 export const problem = {
-  heading: "Your business is paying for work a system should do.",
-  intro:
-    "It never shows up on an invoice. It shows up in hours, in missed calls, and in customers who went somewhere else.",
+  heading: "Where your business loses time and money.",
+  intro: "It never shows on an invoice. It shows in lost hours, missed calls and customers who went elsewhere.",
   // One per column; leads and texts are kept to similar lengths so the columns line up.
   points: [
     {
-      lead: "Hours lost to repeat work.",
-      text: "Copy-paste between tools eats the day. A workflow does it in seconds.",
+      lead: "Repeat work.",
+      text: "Copying data between tools eats hours. A workflow does it in seconds.",
     },
     {
-      lead: "Calls nobody answers.",
-      text: "Few callers leave a voicemail. An AI agent picks up in seconds, any hour.",
+      lead: "Missed calls.",
+      text: "An unanswered call goes to a competitor. An AI agent picks up, any hour.",
     },
     {
-      lead: "Work spread across tools.",
-      text: "Orders in a spreadsheet, leads in WhatsApp. Custom software puts them in one place.",
+      lead: "Scattered tools.",
+      text: "Orders in a spreadsheet, leads in WhatsApp. One system keeps it together.",
     },
   ],
 };
 
 export const servicesIntro = {
-  heading: "Our services: AI, software and websites.",
-  intro:
-    "Six services, from AI agents that answer your calls to the website customers find first. Most clients start with an AI agent or an automation, then add more.",
+  heading: "Our services",
+  intro: "Most clients start with an AI agent or an automation, then add more.",
 };
 
 /** In the order they matter to the business. Each one has a demo visual in ServiceWidgets.tsx, in this order. */
@@ -80,7 +88,7 @@ export const services = [
     id: "ai-agents",
     name: "AI agents",
     headline: "AI voice and chat agents",
-    text: "Voice agents, chat agents, AI receptionists and chatbots trained on your own documents. They answer calls and messages, handle routine questions and pass anything unusual to your team.",
+    text: "AI receptionists, voice agents and chatbots that answer calls and messages, day or night.",
     cta: "Ask about AI agents",
     examples: ["Voice agents", "Chat agents", "AI receptionists", "RAG chatbots"],
   },
@@ -88,7 +96,7 @@ export const services = [
     id: "ai-workflows",
     name: "AI workflows and automation",
     headline: "AI workflow automation",
-    text: "We connect your CRM, inbox, calendar and billing with n8n or custom pipelines, so each job moves to the next step on its own and your team stops copying data by hand.",
+    text: "n8n and custom workflows that connect your CRM, inbox and calendar, so data moves on its own.",
     cta: "Ask about automation",
     examples: ["n8n workflows", "Custom pipelines", "Integrations"],
   },
@@ -96,7 +104,7 @@ export const services = [
     id: "websites",
     name: "Websites",
     headline: "Website design and development",
-    text: "Shopify stores, WordPress and GoHighLevel sites, or custom React builds. Fast on a phone, clear about what you do, and set up to capture leads from the first day.",
+    text: "Shopify, WordPress, GoHighLevel and custom React sites, built to turn visitors into leads.",
     cta: "Ask about a website",
     examples: ["Shopify", "WordPress", "GoHighLevel", "Custom React"],
   },
@@ -104,7 +112,7 @@ export const services = [
     id: "saas",
     name: "SaaS apps",
     headline: "SaaS product development",
-    text: "We build your SaaS product from plan to launch: user accounts, roles, billing, dashboards and the infrastructure under it, planned to hold up as you grow.",
+    text: "Full SaaS products with accounts, billing and dashboards, from plan to launch.",
     cta: "Ask about a SaaS build",
     examples: ["Accounts and roles", "Billing", "Dashboards"],
   },
@@ -112,7 +120,7 @@ export const services = [
     id: "custom-software",
     name: "Custom software",
     headline: "Custom software and internal tools",
-    text: "Web software built around how your business runs. Ordering systems, CRMs, admin panels and reporting that replace the spreadsheets and the workarounds.",
+    text: "CRMs, ordering systems and admin panels built around how your business runs.",
     cta: "Ask about custom software",
     examples: ["Internal tools", "CRMs", "Ordering systems"],
   },
@@ -120,7 +128,7 @@ export const services = [
     id: "mobile",
     name: "Mobile apps",
     headline: "Mobile app development",
-    text: "iOS and Android apps for booking, ordering and field teams, connected to the systems you already run and simple enough to use with one hand.",
+    text: "iOS and Android apps for booking, ordering and field teams.",
     cta: "Ask about a mobile app",
     examples: ["iOS and Android", "Field team apps", "Booking apps"],
   },
@@ -128,8 +136,8 @@ export const services = [
 
 export const receptionist = {
   eyebrow: "AI receptionist",
-  heading: "Never miss a lead again.",
-  text: "When nobody picks up, the caller rings the next business on their list. Your AI receptionist answers in seconds, books the appointment and sends the follow-up, at 2 p.m. or 2 a.m.",
+  heading: "Never miss a call again.",
+  text: "Your AI receptionist answers in seconds, books the appointment and sends the follow-up, day or night.",
   // Six steps, one per icon in Receptionist.tsx.
   flow: [
     { label: "Call comes in" },
@@ -145,60 +153,59 @@ export const receptionist = {
 } as const;
 
 export const work = {
-  heading: "Recent projects we've delivered.",
-  intro: "Online stores, ordering systems and business software we've built for clients, with the problem each one solved.",
+  heading: "Our recent projects",
+  intro: "Stores, ordering systems and business software we've built for clients.",
   labels: { problem: "The problem", built: "What we built", result: "The result" },
   viewCase: "Ask about a project like this",
   viewAll: "Tell us about your project",
 };
 
 export const process = {
-  heading: "How we work with you, in four steps.",
+  heading: "How we work",
   steps: [
     {
       title: "Discover",
-      text: "A free call to learn your business and your workload, and to agree where automation pays off.",
+      text: "A free call to understand your business and what to automate first.",
     },
     {
       title: "Design",
-      text: "We plan the system, the flows and the integrations, and you approve the plan before we build.",
+      text: "We plan the system, and you approve it before we build.",
     },
     {
       title: "Build",
-      text: "Senior engineers design and oversee the build, with regular updates so you see it take shape.",
+      text: "Senior engineers design and oversee the build. You get regular updates.",
     },
     {
       title: "Launch",
-      text: "We test it with you, go live, and stay on to keep improving the results over time.",
+      text: "We test it with you, go live and keep improving it.",
     },
   ],
-  closing: "Timelines depend on scope. You get one on the first call, once we know what you need.",
+  closing: "You get a timeline on the first call, once we know what you need.",
   cta: "Book your free call",
 };
 
 export const about = {
-  heading: "Why businesses choose Dovelt.",
-  intro:
-    "Dovelt is a software studio working with businesses in the US, Canada and Europe. You deal with the people accountable for the result.",
+  heading: "Why Dovelt",
+  intro: "A software studio working with businesses in the US, Canada and Europe.",
   points: [
     {
       title: "Engineer-led.",
-      text: "Senior engineers design and oversee every system, from the first plan through to launch.",
+      text: "Senior engineers design and oversee every system.",
     },
     {
-      title: "Everything works together.",
-      text: "Your agents, workflows, software and website share the same data, so your team stops copying it between tools.",
+      title: "Everything connected.",
+      text: "Your agents, software and website share the same data.",
     },
     {
       title: "Fast delivery.",
-      text: "A clear scope and regular updates keep the build moving, so you always know where it stands.",
+      text: "A clear scope and regular updates keep the build moving.",
     },
     {
-      title: "Clear ownership.",
-      text: "One team is accountable for the result, before launch and after it.",
+      title: "One accountable team.",
+      text: "The same team owns the result before and after launch.",
     },
   ],
-  support: "After launch we stay available for updates, fixes and improvements.",
+  support: "After launch, we stay on for updates and fixes.",
   photoAlt: "Sample photo of a desk with a laptop showing code and a screen with a website layout",
 };
 
@@ -225,31 +232,31 @@ export const numbers: { value: number | null; display: string; label: string; co
   ];
 
 export const faq = {
-  heading: "Common questions before you book a call.",
+  heading: "Common questions",
   sidebarTitle: "Still unsure?",
-  sidebarText: "Tell us what you are trying to fix and we will say whether we can help.",
+  sidebarText: "Tell us what you need and we'll tell you if we can help.",
 };
 
 export const faqs = [
   {
     question: "What can an AI agent actually do for my business?",
     answer:
-      "It answers calls, chats and messages, handles the routine questions, qualifies the enquiry, books appointments and updates your CRM. Anything outside its rules goes straight to your team.",
+      "It answers calls and messages, qualifies the enquiry, books appointments and updates your CRM. Anything unusual goes to your team.",
   },
   {
     question: "Will the AI sound robotic or say the wrong thing?",
     answer:
-      "We train it on your business and test it with real call scenarios before it goes live. It follows your rules, and it hands the call to you whenever you want it to.",
+      "We train it on your business and test it with real call scenarios before launch. It follows your rules and hands the call to you when you want.",
   },
   {
     question: "How much does it cost?",
     answer:
-      "Every project is quoted on scope. Book a free call, tell us what you need, and we will give you a clear number.",
+      "Every project is quoted on scope. Book a free call and we'll give you a clear number.",
   },
   {
     question: "How long does a project take?",
     answer:
-      "It depends on scope: a single workflow is much quicker than a SaaS product. You get a timeline on the first call, once we understand what you are asking for.",
+      "It depends on scope. A single workflow is much quicker than a SaaS product. You get a timeline on the first call.",
   },
   {
     question: "Can you work with the tools we already use?",
@@ -259,23 +266,23 @@ export const faqs = [
   {
     question: "Can you improve the website or software we already have?",
     answer:
-      "Yes. We can fix, redesign or extend what you have instead of starting again from scratch.",
+      "Yes. We can fix, redesign or extend what you have.",
   },
   {
     question: "What happens after launch?",
     answer:
-      "We stay available for support, updates and improvements, and we can track the results with you.",
+      "We stay on for support, updates and improvements.",
   },
   {
     question: "You are in Pakistan and we are not. How does that work?",
     answer:
-      "Most of our clients are in the US, with others in Canada and Europe. We arrange calls around your time zone and keep updates in writing, so progress is easy to follow.",
+      "Most of our clients are in the US, with others in Canada and Europe. We schedule calls in your time zone and send updates in writing.",
   },
 ];
 
 export const contact = {
-  heading: "Tell us what you want to build or automate.",
-  text: "Answer a few quick questions. We'll reply with next steps or a time for a call.",
+  heading: "Tell us what you need.",
+  text: "Answer a few quick questions and we'll get back to you.",
   submit: "Send my message",
   success: "Thanks, we have your message. We will be in touch soon.",
   chatPrompt: "Prefer a quick chat?",
@@ -462,8 +469,8 @@ export const demo = {
 
 /** The animated workflow canvas. The labels are sample steps, not a real client's setup. */
 export const workflowShowcase = {
-  heading: "See an automated workflow handle a new enquiry.",
-  text: "A new enquiry arrives, an AI agent checks it against your tools, and the right person on your team gets one clear email.",
+  heading: "How an automated workflow handles an enquiry.",
+  text: "A new enquiry comes in, an AI agent checks it, and your team gets one clear email.",
   alt: "An animated workflow: a website enquiry is checked against the CRM, qualified by an AI agent that uses five tools, sorted, and sent to the team by email",
   trigger: { label: "New enquiry", note: "Website form" },
   lookup: { label: "Check the CRM" },
@@ -475,8 +482,8 @@ export const workflowShowcase = {
 
 /** The animated receptionist canvas. The labels are sample steps, not a real client's setup. */
 export const receptionistFlow = {
-  heading: "Watch a call become a booking.",
-  text: "A customer rings, the voice agent answers and checks your calendar, and the meeting is booked and confirmed on the same call.",
+  heading: "How the AI receptionist books a call.",
+  text: "It answers, checks your calendar, books the meeting and sends the confirmation.",
   alt: "An animated workflow: an incoming call triggers a customer record lookup, then a voice agent that uses a voice, an AI model and your services and prices. The call is routed two ways: a calendar check and video meeting for a booking, and a CRM update for every call. Both end in a WhatsApp confirmation",
   trigger: { label: "Incoming call", note: "Customer rings" },
   agent: { label: "Answer and qualify", note: "Voice agent" },
