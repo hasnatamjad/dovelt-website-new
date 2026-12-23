@@ -1,4 +1,4 @@
-import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
@@ -12,25 +12,19 @@ const linkClass =
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-  const { scrollY } = useScroll();
-  useMotionValueEvent(scrollY, "change", (y) => setScrolled(y > 16));
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4">
       <div
         className={cn(
-          "mx-auto rounded-2xl border transition-[max-width,box-shadow,background-color,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none",
+          "liquid-glass mx-auto transition-[border-radius,background-color] duration-300 motion-reduce:transition-none",
           "md:max-w-[44rem] lg:max-w-[52rem]",
-          // At the top: no border, soft shadow on a light frosted bar. Scrolled: liquid glass. Menu open: solid.
-          open
-            ? "border-white bg-white shadow-soft"
-            : scrolled
-              ? "liquid-glass"
-              : "border-transparent bg-white/70 shadow-soft backdrop-blur-md",
+          // Liquid glass at all times. A full pill while closed; the open phone menu gets a
+          // softer corner and a whiter pane so the links stay easy to read.
+          open ? "rounded-[1.75rem] bg-white/85" : "rounded-full",
         )}
       >
-        <div className="flex h-14 items-center justify-between gap-6 pl-5 pr-1.5 md:px-6">
+        <div className="flex h-14 items-center justify-between gap-6 pl-6 pr-2 md:px-7">
           <a
             href="#top"
             className="shrink-0 rounded-md focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
@@ -70,7 +64,7 @@ export function Header() {
             <motion.nav
               id="mobile-nav"
               aria-label="Mobile"
-              className="flex flex-col gap-1 border-t px-6 pb-6 pt-4 md:hidden"
+              className="flex flex-col gap-1 border-t border-white/60 px-6 pb-6 pt-4 md:hidden"
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
