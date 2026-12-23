@@ -2,7 +2,7 @@ import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-
 import { Menu, X } from "lucide-react";
 import { useRef, useState } from "react";
 
-import { Logo } from "@/components/Logo";
+import { DoveltWordmark } from "@/components/DoveltWordmark";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -43,7 +43,7 @@ export function Header() {
             href="#top"
             className="shrink-0 rounded-md focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
           >
-            <Logo />
+            <DoveltWordmark />
           </a>
 
           <nav

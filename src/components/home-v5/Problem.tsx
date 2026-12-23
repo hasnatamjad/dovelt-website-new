@@ -1,7 +1,6 @@
-import { PhoneMissed, Repeat2, Unplug, type LucideIcon } from "lucide-react";
 
 import { placeholders } from "@/assets/placeholders";
-import { GradientIcon } from "@/components/home-v2/GradientIcon";
+import { MissedCall, RepeatWork, Scattered, type DoveltIcon } from "@/components/icons/DoveltIcons";
 import { Section } from "@/components/home/Section";
 import { Reveal } from "@/components/motion/Reveal";
 
@@ -15,7 +14,7 @@ const pictures = [
 ];
 
 // One icon above each point's title, in the same order as the pictures.
-const icons: LucideIcon[] = [Repeat2, PhoneMissed, Unplug];
+const icons: DoveltIcon[] = [RepeatWork, MissedCall, Scattered];
 
 export function Problem() {
   return (
@@ -47,7 +46,10 @@ export function Problem() {
                 {/* Same short title and same two-line text in every column, so the rows line up. */}
                 {/* Icon on the left; heading and text share the column on the right. */}
                 <div className="mt-8 flex items-start gap-3">
-                  <GradientIcon icon={icons[i] ?? Repeat2} className="mt-0.5 size-6 shrink-0" />
+                  {(() => {
+                    const Icon = icons[i] ?? RepeatWork;
+                    return <Icon className="mt-0.5 size-7 shrink-0 text-foreground" />;
+                  })()}
                   <div>
                     <h3 className="font-display text-lg font-semibold tracking-tight xl:text-2xl">
                       {point.lead}

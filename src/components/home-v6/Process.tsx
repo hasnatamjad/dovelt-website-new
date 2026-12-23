@@ -1,5 +1,5 @@
 import { useScroll } from "framer-motion";
-import { Code2, PenTool, PhoneCall, Rocket, type LucideIcon } from "lucide-react";
+import { Build, Design, Discover, Launch, type DoveltIcon } from "@/components/icons/DoveltIcons";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 import { TextLink } from "@/components/home/Cta";
@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 import { bookHref, process } from "./content";
 
-const icons: LucideIcon[] = [PhoneCall, PenTool, Code2, Rocket];
+const icons: DoveltIcon[] = [Discover, Design, Build, Launch];
 const STEPS = process.steps.length;
 
 export function Process() {
@@ -74,7 +74,7 @@ export function Process() {
                     strokeWidth={1.75}
                     className={cn(
                       "relative size-6 transition-colors duration-500",
-                      lit ? "text-foreground" : "text-muted-foreground",
+                      lit ? "text-foreground [--icon-dot:currentColor]" : "text-muted-foreground",
                     )}
                   />
                 )}

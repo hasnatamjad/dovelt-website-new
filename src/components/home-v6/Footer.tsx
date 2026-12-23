@@ -1,6 +1,6 @@
 import { siInstagram, siX } from "simple-icons";
 
-import { Logo } from "@/components/Logo";
+import { DoveltWordmark } from "@/components/DoveltWordmark";
 
 import { EMAIL, footer, links, PHONE, services, socials } from "./content";
 
@@ -30,7 +30,7 @@ export function Footer() {
               href="#top"
               className="inline-block rounded-md focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-brand-bright focus-visible:ring-offset-4 focus-visible:ring-offset-ink"
             >
-              <Logo variant="dark" className="h-7" />
+              <DoveltWordmark tone="white" className="h-7" />
             </a>
             <p className="type-body mt-5 max-w-xs text-ink-foreground/80">{footer.tagline}</p>
             <ul className="mt-8 flex gap-5">

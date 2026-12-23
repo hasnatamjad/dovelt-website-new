@@ -1,22 +1,24 @@
 import {
   ArrowRight,
-  Bot,
-  CalendarCheck,
-  Database,
-  ListChecks,
-  PhoneCall,
-  Send,
-  type LucideIcon,
 } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 
+import {
+  AgentAnswers,
+  Books,
+  CallIn,
+  CrmUpdated,
+  FollowUp,
+  Qualifies,
+  type DoveltIcon,
+} from "@/components/icons/DoveltIcons";
 import { Reveal } from "@/components/motion/Reveal";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 import { receptionist } from "./content";
 
-const icons: LucideIcon[] = [PhoneCall, Bot, ListChecks, CalendarCheck, Database, Send];
+const icons: DoveltIcon[] = [CallIn, AgentAnswers, Qualifies, Books, CrmUpdated, FollowUp];
 const LAST = receptionist.flow.length - 1;
 
 /** The one dark section on the page, as the brand allows. */
@@ -119,7 +121,7 @@ export function Receptionist() {
                         strokeWidth={1.75}
                         className={cn(
                           "relative size-6 transition-colors duration-500",
-                          lit ? "text-foreground" : "text-primary-foreground/50",
+                          lit ? "text-foreground [--icon-dot:currentColor]" : "text-primary-foreground/50",
                         )}
                       />
                     )}

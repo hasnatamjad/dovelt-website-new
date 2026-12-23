@@ -1,4 +1,4 @@
-import { Globe, Handshake, Presentation, Users, type LucideIcon } from "lucide-react";
+import { FastStart, Industry, Prototype, TeamOutput, type DoveltIcon } from "@/components/icons/DoveltIcons";
 
 import { Section } from "./Section";
 import { Reveal } from "@/components/motion/Reveal";
@@ -6,7 +6,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { about } from "./content";
 
 // One icon per point, in the same order: output, fast start, prototypes, industry know-how.
-const icons: LucideIcon[] = [Users, Handshake, Presentation, Globe];
+const icons: DoveltIcon[] = [TeamOutput, FastStart, Prototype, Industry];
 
 /** Why Dovelt: a centred headline and subline, then four points, each with a teal icon tile. */
 export function About() {
@@ -35,9 +35,9 @@ export function About() {
                 {Icon && (
                   <span
                     aria-hidden="true"
-                    className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-[#D5F7F1] text-[#0E7C71] lg:size-16"
+                    className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-[#D5F7F1] text-foreground lg:size-16"
                   >
-                    <Icon className="size-6 lg:size-7" strokeWidth={1.75} />
+                    <Icon className="size-7 lg:size-8" />
                   </span>
                 )}
                 <div className="pt-1">
