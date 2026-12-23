@@ -317,12 +317,12 @@
   }
 }
 
-/* Home v6: design pass. Brand fonts (Montserrat headings, Inter body), tighter corners,
+/* Home v6: design pass. Fonts: Plus Jakarta Sans headings, Inter body, tighter corners,
    teal-tinted neutrals in place of grey, and two section backgrounds (white and a mint tint). */
 @layer base {
   .home-v6 {
     --radius: 0.375rem;
-    --font-outfit: "Montserrat", "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-outfit: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
     --font-figtree: "Inter", ui-sans-serif, system-ui, sans-serif;
 
     --background: #ffffff;
