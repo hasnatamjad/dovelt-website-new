@@ -49,7 +49,7 @@ function HomeV5() {
       <SmoothScroll />
       <PlaybackProvider>
         <IconGradientDefs />
-        <div id="top" className="overflow-x-clip">
+        <div id="top" className="home-v5 overflow-x-clip">
           <Header />
           <main>
             <Hero />

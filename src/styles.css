@@ -293,3 +293,21 @@
   line-height: 1.25rem;
   font-weight: 500;
 }
+
+/* Home v5 only: brand-tinted lines and card edges in place of the grey hairlines.
+   In the base layer so any explicit border colour utility (white/15, primary, ...) still wins. */
+@layer base {
+  .home-v5 *,
+  .home-v5 *::before,
+  .home-v5 *::after {
+    border-color: #cdeee8;
+  }
+
+  /* Cards and panels: a soft mint edge with a teal-tinted shadow, so they lift off the page. */
+  .home-v5 :is(.rounded-xl, .rounded-2xl, .rounded-3xl).border {
+    border-color: #bfeae2;
+    box-shadow:
+      0 1px 2px rgb(10 26 36 / 0.04),
+      0 22px 48px -26px rgb(14 159 144 / 0.38);
+  }
+}
