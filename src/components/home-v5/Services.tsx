@@ -1,10 +1,9 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, Plus } from "lucide-react";
 import { useId, useState } from "react";
 
+import { TextLink } from "@/components/home/Cta";
 import { Section } from "@/components/home/Section";
 import { Reveal } from "@/components/motion/Reveal";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 import { services, servicesIntro } from "./content";
@@ -60,16 +59,21 @@ export function Services() {
                   <span className="flex-1 text-balance font-display text-[1.375rem] font-semibold leading-7 tracking-tight lg:text-[2rem] lg:leading-10">
                     {service.headline}
                   </span>
+                  {/* Small plus that turns into a minus: the upright bar folds away when open. */}
                   <span
                     aria-hidden="true"
                     className={cn(
-                      "flex size-10 shrink-0 items-center justify-center rounded-full border transition-all duration-300 lg:size-12",
-                      isOpen
-                        ? "rotate-45 border-transparent bg-brand-gradient"
-                        : "group-hover:border-foreground/30",
+                      "relative flex size-7 shrink-0 items-center justify-center rounded-full border transition-colors duration-300",
+                      isOpen ? "border-foreground bg-foreground text-white" : "group-hover:border-foreground/40",
                     )}
                   >
-                    <Plus className="size-5" />
+                    <span className="absolute h-[1.5px] w-2.5 rounded-full bg-current" />
+                    <span
+                      className={cn(
+                        "absolute h-2.5 w-[1.5px] rounded-full bg-current transition-transform duration-300",
+                        isOpen ? "scale-y-0" : "scale-y-100",
+                      )}
+                    />
                   </span>
                 </button>
               </h3>
@@ -95,12 +99,9 @@ export function Services() {
                         </div>
                       )}
                       <p className="type-body mt-6 max-w-xl">{service.text}</p>
-                      <Button asChild variant="brand" size="pillSm" className="mt-6">
-                        <a href="#contact">
-                          {servicesIntro.more}
-                          <ArrowRight className="transition-transform duration-200 group-hover:translate-x-0.5" />
-                        </a>
-                      </Button>
+                      <TextLink href="#contact" className="mt-6">
+                        {servicesIntro.more}
+                      </TextLink>
                     </div>
                   </motion.div>
                 )}
