@@ -30,7 +30,7 @@ export function Header() {
               : "border-transparent bg-white/70 shadow-soft backdrop-blur-md",
         )}
       >
-        <div className="flex h-12 items-center justify-between gap-6 pl-5 pr-1.5 md:px-6">
+        <div className="flex h-14 items-center justify-between gap-6 pl-5 pr-1.5 md:px-6">
           <a
             href="#top"
             className="shrink-0 rounded-md focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
