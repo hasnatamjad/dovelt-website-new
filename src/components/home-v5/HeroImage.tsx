@@ -59,7 +59,7 @@ export function HeroImage() {
             {heroImage.services.map((service) => (
               <li
                 key={service}
-                className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm text-white/85 backdrop-blur-sm"
+                className="rounded-md border border-white/15 bg-white/5 px-4 py-2 text-sm text-white/85 backdrop-blur-sm"
               >
                 {service}
               </li>

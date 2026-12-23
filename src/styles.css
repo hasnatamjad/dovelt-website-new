@@ -297,6 +297,11 @@
 /* Home v5 only: a muted blue-grey taken from the brand navy, in place of the default grey hairlines.
    In the base layer so any explicit border colour utility (white/15, primary, ...) still wins. */
 @layer base {
+  /* Tighter corners on home-v5: base 6px, so lg 6, xl 10, 2xl 14, 3xl 18. Was 16px (2xl 24, 3xl 28). */
+  .home-v5 {
+    --radius: 0.375rem;
+  }
+
   .home-v5 *,
   .home-v5 *::before,
   .home-v5 *::after {

@@ -72,7 +72,7 @@ export function Receptionist() {
       aria-labelledby="receptionist-title"
       className="scroll-mt-24 px-4 py-16 lg:py-24"
     >
-      <div className="mx-auto max-w-[1340px] rounded-[2rem] bg-primary text-primary-foreground lg:rounded-[2.5rem]">
+      <div className="mx-auto max-w-[1340px] rounded-2xl bg-primary text-primary-foreground lg:rounded-3xl">
         <div className="px-6 py-20 lg:px-16 lg:py-28">
           <Reveal className="max-w-2xl">
             <p className="type-caption text-primary-foreground/60">{receptionist.eyebrow}</p>
@@ -145,7 +145,7 @@ export function Receptionist() {
               {receptionist.usedBy.map((item) => (
                 <span
                   key={item}
-                  className="type-caption rounded-full border border-primary-foreground/20 px-4 py-2"
+                  className="type-caption rounded-md border border-primary-foreground/20 px-4 py-2"
                 >
                   {item}
                 </span>

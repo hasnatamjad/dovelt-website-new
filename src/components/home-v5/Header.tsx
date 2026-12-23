@@ -32,7 +32,7 @@ export function Header() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4">
       <div
         className={cn(
-          "mx-auto rounded-[2rem] border backdrop-blur-md transition-[max-width,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none",
+          "mx-auto rounded-2xl border backdrop-blur-md transition-[max-width,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none",
           compact ? "md:max-w-[34rem] lg:max-w-[40rem]" : "md:max-w-[46rem] lg:max-w-[58rem]",
           open ? "bg-card" : "bg-card/80",
           scrolled || open ? "shadow-soft" : "shadow-none",

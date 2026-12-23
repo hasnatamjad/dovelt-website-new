@@ -35,7 +35,7 @@ export function About() {
                 {Icon && (
                   <span
                     aria-hidden="true"
-                    className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-[#D5F7F1] text-[#0E7C71] lg:size-16"
+                    className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-[#D5F7F1] text-[#0E7C71] lg:size-16"
                   >
                     <Icon className="size-6 lg:size-7" strokeWidth={1.75} />
                   </span>
