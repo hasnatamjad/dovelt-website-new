@@ -316,3 +316,48 @@
       0 20px 44px -26px rgb(10 26 36 / 0.22);
   }
 }
+
+/* Home v6: design pass. Brand fonts (Montserrat headings, Inter body), tighter corners,
+   teal-tinted neutrals in place of grey, and two section backgrounds (white and a mint tint). */
+@layer base {
+  .home-v6 {
+    --radius: 0.375rem;
+    --font-outfit: "Montserrat", "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-figtree: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+    --background: #ffffff;
+    --card: #ffffff;
+    --secondary: #f2f8f7; /* section tint */
+    --accent: #e6f4f1;
+    --muted: #edf6f4;
+    --muted-foreground: #3e5761; /* body copy on white: 7:1 contrast, teal-slate, not grey */
+    --border: #d8ebe7;
+    --input: #cde3de;
+
+    background-color: var(--background);
+    font-family: var(--font-figtree);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .home-v6 *,
+  .home-v6 *::before,
+  .home-v6 *::after {
+    border-color: var(--border);
+  }
+
+  .home-v6 :is(h1, h2, h3) {
+    letter-spacing: -0.02em;
+  }
+
+  .home-v6 p {
+    text-wrap: pretty;
+  }
+
+  /* Cards: a tinted edge and a soft teal-tinted shadow. */
+  .home-v6 :is(.rounded-xl, .rounded-2xl, .rounded-3xl).border {
+    border-color: #d3e8e4;
+    box-shadow:
+      0 1px 2px rgb(10 26 36 / 0.04),
+      0 18px 40px -24px rgb(14 120 110 / 0.22);
+  }
+}
