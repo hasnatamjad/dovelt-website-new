@@ -5,6 +5,9 @@ import propertyPhoto from "./sample-property.jpg.asset.json";
 import workspacePhoto from "./sample-workspace.jpg.asset.json";
 import techBackground from "./home-v5-tech-background.jpg";
 import techBackgroundMobile from "./home-v5-tech-background-mobile.jpg";
+import problemMissed from "./home-v5-problem-missed.jpg";
+import problemRepeatWork from "./home-v5-problem-repeat-work.jpg";
+import problemScattered from "./home-v5-problem-scattered.jpg";
 
 const NAVY = "#0A1A24";
 const MIST = "#F6FAFA";
@@ -289,6 +292,11 @@ export const placeholders = {
   // REPLACE WITH REAL IMAGES if you have better ones
   techBackground,
   techBackgroundMobile,
+  // Home v5: the three problem panels, drawn in code (1200x800).
+  // REPLACE WITH REAL PHOTOS when you have them
+  problemRepeatWork,
+  problemMissed,
+  problemScattered,
   // TODO: replace with the official GoHighLevel logo (not available in Simple Icons).
   gohighlevelIconPath:
     "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 4.5 5 5h-3.25V17h-3.5v-5.5H7l5-5Z",

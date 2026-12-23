@@ -64,14 +64,17 @@ export const problem = {
   points: [
     {
       lead: "Repeat work.",
+      alt: "Paper invoices beside a laptop where orders are being typed into a spreadsheet by hand",
       text: "Copying data between tools eats hours. A workflow does it in seconds.",
     },
     {
       lead: "Missed calls.",
+      alt: "A laptop calendar with three missed meetings and a phone showing three missed calls",
       text: "An unanswered call goes to a competitor. An AI agent picks up, any hour.",
     },
     {
       lead: "Scattered tools.",
+      alt: "Orders in a spreadsheet, customer messages on a phone and follow-ups in a paper notebook",
       text: "Orders in a spreadsheet, leads in WhatsApp. One system keeps it together.",
     },
   ],
