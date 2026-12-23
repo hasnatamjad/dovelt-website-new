@@ -64,9 +64,9 @@ export function Header() {
             id="mobile-nav"
             aria-label="Mobile"
             className="liquid-glass mx-auto mt-2 flex flex-col rounded-3xl bg-white/80 px-6 py-3 md:hidden"
-            initial={{ clipPath: "inset(0 0 100% 0 round 1.5rem)", opacity: 0, y: -6 }}
-            animate={{ clipPath: "inset(0 0 0% 0 round 1.5rem)", opacity: 1, y: 0 }}
-            exit={{ clipPath: "inset(0 0 100% 0 round 1.5rem)", opacity: 0, y: -6 }}
+            initial={{ clipPath: "inset(-48px -48px 100% -48px round 1.5rem)", opacity: 0, y: -6 }}
+            animate={{ clipPath: "inset(-48px -48px -48px -48px round 1.5rem)", opacity: 1, y: 0 }}
+            exit={{ clipPath: "inset(-48px -48px 100% -48px round 1.5rem)", opacity: 0, y: -6 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           >
             {navLinks.map((link) => (
