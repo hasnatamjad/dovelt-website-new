@@ -62,10 +62,7 @@ export function Services() {
                   {/* Small plus that turns into a minus: the upright bar folds away when open. */}
                   <span
                     aria-hidden="true"
-                    className={cn(
-                      "relative flex size-7 shrink-0 items-center justify-center rounded-full border transition-colors duration-300",
-                      isOpen ? "border-foreground bg-foreground text-white" : "group-hover:border-foreground/40",
-                    )}
+                    className="relative flex size-7 shrink-0 items-center justify-center rounded-full bg-brand-gradient text-foreground transition-transform duration-300 group-hover:scale-110"
                   >
                     <span className="absolute h-[1.5px] w-2.5 rounded-full bg-current" />
                     <span
