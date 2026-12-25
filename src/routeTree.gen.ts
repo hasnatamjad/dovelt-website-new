@@ -15,6 +15,7 @@ import { Route as HomeV3RouteImport } from './routes/home-v3'
 import { Route as HomeV4RouteImport } from './routes/home-v4'
 import { Route as HomeV5RouteImport } from './routes/home-v5'
 import { Route as HomeV6RouteImport } from './routes/home-v6'
+import { Route as HomeV7RouteImport } from './routes/home-v7'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -46,6 +47,11 @@ const HomeV6Route = HomeV6RouteImport.update({
   path: '/home-v6',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HomeV7Route = HomeV7RouteImport.update({
+  id: '/home-v7',
+  path: '/home-v7',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -54,6 +60,7 @@ export interface FileRoutesByFullPath {
   '/home-v4': typeof HomeV4Route
   '/home-v5': typeof HomeV5Route
   '/home-v6': typeof HomeV6Route
+  '/home-v7': typeof HomeV7Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -62,6 +69,7 @@ export interface FileRoutesByTo {
   '/home-v4': typeof HomeV4Route
   '/home-v5': typeof HomeV5Route
   '/home-v6': typeof HomeV6Route
+  '/home-v7': typeof HomeV7Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -71,13 +79,14 @@ export interface FileRoutesById {
   '/home-v4': typeof HomeV4Route
   '/home-v5': typeof HomeV5Route
   '/home-v6': typeof HomeV6Route
+  '/home-v7': typeof HomeV7Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/home-v2' | '/home-v3' | '/home-v4' | '/home-v5' | '/home-v6'
+  fullPaths: '/' | '/home-v2' | '/home-v3' | '/home-v4' | '/home-v5' | '/home-v6' | '/home-v7'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/home-v2' | '/home-v3' | '/home-v4' | '/home-v5' | '/home-v6'
-  id: '__root__' | '/' | '/home-v2' | '/home-v3' | '/home-v4' | '/home-v5' | '/home-v6'
+  to: '/' | '/home-v2' | '/home-v3' | '/home-v4' | '/home-v5' | '/home-v6' | '/home-v7'
+  id: '__root__' | '/' | '/home-v2' | '/home-v3' | '/home-v4' | '/home-v5' | '/home-v6' | '/home-v7'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -87,6 +96,7 @@ export interface RootRouteChildren {
   HomeV4Route: typeof HomeV4Route
   HomeV5Route: typeof HomeV5Route
   HomeV6Route: typeof HomeV6Route
+  HomeV7Route: typeof HomeV7Route
 }
 
 declare module '@tanstack/react-router' {
@@ -133,6 +143,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HomeV6RouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/home-v7': {
+      id: '/home-v7'
+      path: '/home-v7'
+      fullPath: '/home-v7'
+      preLoaderRoute: typeof HomeV7RouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -143,6 +160,7 @@ const rootRouteChildren: RootRouteChildren = {
   HomeV4Route: HomeV4Route,
   HomeV5Route: HomeV5Route,
   HomeV6Route: HomeV6Route,
+  HomeV7Route: HomeV7Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
