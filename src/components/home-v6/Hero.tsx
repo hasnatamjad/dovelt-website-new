@@ -50,7 +50,7 @@ function WebsiteMockup() {
 
             <div className="relative">
               <img
-                src={placeholders.propertyPhoto}
+                src={placeholders.heroProperty}
                 alt=""
                 width={1024}
                 height={1024}

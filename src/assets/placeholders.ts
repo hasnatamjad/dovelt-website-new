@@ -8,6 +8,17 @@ import techBackgroundMobile from "./home-v5-tech-background-mobile.jpg";
 import problemMissed from "./home-v5-problem-missed.jpg";
 import problemRepeatWork from "./home-v5-problem-repeat-work.jpg";
 import problemScattered from "./home-v5-problem-scattered.jpg";
+import heroProperty from "./home-v5-hero-property.jpg";
+import heroVideo from "./home-v6-hero-video.mp4";
+import heroVideoPoster from "./home-v6-hero-video-poster.jpg";
+import projectShop from "./home-v6-project-shop.jpg";
+import projectRestaurant from "./home-v6-project-restaurant.jpg";
+import projectCrm from "./home-v6-project-crm.jpg";
+import projectClinic from "./home-v6-project-clinic.jpg";
+import projectSaas from "./home-v6-project-saas.jpg";
+import projectMobile from "./home-v6-project-mobile.jpg";
+import projectRealEstate from "./home-v6-project-realestate.jpg";
+import projectChat from "./home-v6-project-chat.jpg";
 
 const NAVY = "#0A1A24";
 const MIST = "#F6FAFA";
@@ -297,6 +308,25 @@ export const placeholders = {
   problemRepeatWork,
   problemMissed,
   problemScattered,
+  // Home v5 and v6: the photo in the first hero's website mockup, drawn in code (1024x1024).
+  // REPLACE WITH A REAL PROPERTY PHOTO
+  heroProperty,
+  // Home v6, third hero: muted looping background video (abstract teal network, made in code,
+  // 1280x720, 10s) and its first frame as the poster. REPLACE WITH YOUR OWN VIDEO
+  heroVideo,
+  heroVideoPoster,
+  // Home v6, fourth hero: project mockups for the two marquees, drawn in code (960x640).
+  // REPLACE WITH REAL PROJECT MOCKUPS (same 3:2 shape works best)
+  projectMockups: [
+    { src: projectShop, alt: "Online store for a clothing brand" },
+    { src: projectRestaurant, alt: "Restaurant ordering site with a live kitchen screen" },
+    { src: projectCrm, alt: "Sales pipeline in a custom CRM" },
+    { src: projectClinic, alt: "Dental clinic website with online booking" },
+    { src: projectSaas, alt: "Revenue dashboard in a SaaS product" },
+    { src: projectMobile, alt: "Booking and fitness screens in a mobile app" },
+    { src: projectRealEstate, alt: "Real estate website with viewing booking" },
+    { src: projectChat, alt: "AI chat assistant booking a repair" },
+  ],
   // TODO: replace with the official GoHighLevel logo (not available in Simple Icons).
   gohighlevelIconPath:
     "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 4.5 5 5h-3.25V17h-3.5v-5.5H7l5-5Z",

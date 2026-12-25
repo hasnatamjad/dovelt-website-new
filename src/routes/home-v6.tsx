@@ -11,6 +11,8 @@ import { Footer } from "@/components/home-v6/Footer";
 import { Header } from "@/components/home-v6/Header";
 import { Hero } from "@/components/home-v6/Hero";
 import { HeroImage } from "@/components/home-v6/HeroImage";
+import { HeroMarquee } from "@/components/home-v6/HeroMarquee";
+import { HeroVideo } from "@/components/home-v6/HeroVideo";
 import { Problem } from "@/components/home-v6/Problem";
 import { Process } from "@/components/home-v6/Process";
 import { Receptionist } from "@/components/home-v6/Receptionist";
@@ -53,8 +55,12 @@ function HomeV6() {
           <Header />
           <main>
             <Hero />
-            {/* Second hero to compare against the first. Keep one. */}
+            {/* Heroes 2 to 4 are there to compare against the first. Keep one. */}
             <HeroImage />
+            {/* Third hero: background video. */}
+            <HeroVideo />
+            {/* Fourth hero: two marquees of project mockups. */}
+            <HeroMarquee />
             <Tools />
             <Problem />
             <Services />
